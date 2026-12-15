@@ -1,0 +1,25 @@
+.btn {
+  padding: 8px 15px;
+  border-radius: 3px;
+  cursor: pointer;
+  border: 2px solid var(--primary);
+  transition: 0.2s opacity;
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--gray-2);
+}
+
+.btn-reverse-primary {
+  color: var(--primary);
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  margin: 20px 0;
+}
